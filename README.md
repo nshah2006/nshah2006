@@ -32,5 +32,3 @@
   <img src="https://skillicons.dev/icons?i=py,ts,js,react,nextjs,fastapi,cpp,postgres,mongodb,docker,cloudflare,git&perline=12" />
 </p>
 
-### 📈 Also building
-Quant tooling for futures and ETFs: NinjaTrader indicators (volume profile, chop detection, VCP), IBKR data pipelines in Python, and live signal dashboards.
